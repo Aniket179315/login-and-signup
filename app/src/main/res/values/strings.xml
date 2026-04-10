@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">login and signup</string>
+    <string name="title_activity_auth">Auth</string>
+</resources>
